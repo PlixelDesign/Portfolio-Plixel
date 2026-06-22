@@ -1,0 +1,18 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder de social media cliente 2</title>
+  <desc id="desc">Arquivo visual temporário para substituir por peça real de social media.</desc>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#0D2342"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <rect x="150" y="120" width="900" height="660" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="270" y="210" width="660" height="420" fill="#1B3659" stroke="#60A5FA" stroke-opacity="0.8"/>
+  <text x="150" y="92" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="18" letter-spacing="5">PLACEHOLDER / SOCIAL MEDIA</text>
+  <text x="600" y="430" text-anchor="middle" fill="#FFFFFF" font-family="Bebas Neue, Arial Narrow, sans-serif" font-size="82" letter-spacing="14">CLIENTE 02</text>
+  <text x="600" y="498" text-anchor="middle" fill="#60A5FA" font-family="Poppins, Arial, sans-serif" font-size="22" letter-spacing="4">INSERIR PEÇA REAL</text>
+  <text x="150" y="828" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">@plixel_design</text>
+  <text x="1050" y="828" text-anchor="end" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">02 / 04</text>
+</svg>
