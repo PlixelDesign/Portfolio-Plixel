@@ -1,0 +1,96 @@
+/* ============================================================
+   PLIXEL — TYPOGRAPHY TOKENS
+   Three typefaces only. Bebas Neue (impact), Parisienne (1-word
+   accent, always LARGER than the Bebas it sits beside), Poppins (body).
+   ============================================================ */
+:root {
+  /* — Families — */
+  --font-impact:  'Bebas Neue', 'Arial Narrow', sans-serif;  /* titles, CTAs, labels */
+  --font-script:  'Parisienne', cursive;                     /* single-word accent */
+  --font-body:    'Poppins', system-ui, sans-serif;          /* body, lists, signature */
+
+  /* — Impact scale (Bebas Neue) — px values map the carousel spec —
+     Hero/capa 120–180 · título interno 72–92 · subtítulo 48–64 · label 24–32 */
+  --type-hero:        152px;
+  --type-title:       82px;
+  --type-subtitle:    56px;
+  --type-label:       28px;
+  --type-label-sm:    22px;
+
+  /* — Script accent (Parisienne) sits ~1.3–1.6× over the Bebas beside it — */
+  --type-script-ratio: 1.4;
+
+  /* — Body scale (Poppins) — */
+  --type-body-lg:     20px;   /* SemiBold subtitles / destaques */
+  --type-body:        16px;   /* corpo, explicações */
+  --type-body-sm:     14px;   /* listas, legendas */
+  --type-caption:     10px;   /* technical signature corners */
+
+  /* — Weights — */
+  --weight-body:        400;
+  --weight-medium:      500;
+  --weight-semibold:    600;
+  --weight-bold:        700;
+
+  /* — Tracking — Bebas is ALWAYS wide (+100 to +250 in the spec) — */
+  --track-impact:     0.10em;   /* +100 */
+  --track-impact-xl:  0.18em;   /* hero / big CTAs */
+  --track-label:      0.22em;   /* technical labels, uppercase */
+  --track-signature:  0.18em;
+  --track-body:       0.005em;
+
+  /* — Line heights — */
+  --leading-impact:   0.92;     /* Bebas stacks tight */
+  --leading-title:    0.96;
+  --leading-body:     1.55;
+  --leading-tight:    1.2;
+}
+
+/* Typographic helper classes (optional convenience for cards/kits) */
+.plx-hero {
+  font-family: var(--font-impact);
+  font-size: var(--type-hero);
+  line-height: var(--leading-impact);
+  letter-spacing: var(--track-impact-xl);
+  text-transform: uppercase;
+}
+.plx-title {
+  font-family: var(--font-impact);
+  font-size: var(--type-title);
+  line-height: var(--leading-title);
+  letter-spacing: var(--track-impact);
+  text-transform: uppercase;
+}
+.plx-subtitle {
+  font-family: var(--font-impact);
+  font-size: var(--type-subtitle);
+  line-height: var(--leading-title);
+  letter-spacing: var(--track-impact);
+  text-transform: uppercase;
+}
+.plx-label {
+  font-family: var(--font-impact);
+  font-size: var(--type-label);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+.plx-script {
+  font-family: var(--font-script);
+  line-height: 1;
+  text-transform: none;
+}
+.plx-body {
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  font-weight: var(--weight-body);
+  line-height: var(--leading-body);
+  letter-spacing: var(--track-body);
+}
+.plx-signature {
+  font-family: var(--font-body);
+  font-size: var(--type-caption);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--track-signature);
+  text-transform: uppercase;
+  color: var(--text-signature);
+}
