@@ -1,0 +1,41 @@
+/* ============================================================
+   PLIXEL — SPACING & LAYOUT TOKENS
+   The 60px technical grid is the spine of every dark composition.
+   Spacing scale is a 4px base, but composition snaps to the grid.
+   ============================================================ */
+:root {
+  /* — Technical grid (blueprint background) — */
+  --grid-cell:      60px;   /* 60×60 grid, present on every dark slide */
+  --grid-alpha:     0.07;   /* @kind other */ /* grid line opacity = 7% */
+
+  /* — Spacing scale (4px base) — */
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   24px;
+  --space-6:   32px;
+  --space-8:   48px;
+  --space-10:  60px;   /* one grid cell */
+  --space-12:  80px;
+  --space-16:  120px;  /* two grid cells */
+
+  /* — Slide canvas — Plixel publishes 1080×1350 (4:5 Instagram) — */
+  --canvas-w:   1080px;
+  --canvas-h:   1350px;
+  --canvas-margin: 80px;     /* safe margin inside the slide */
+  --canvas-pad:    60px;     /* edge padding for the technical signature */
+
+  /* — Radii — Plixel is technical & sharp: radii stay small — */
+  --radius-none: 0;
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-pill: 999px;
+
+  /* — Border weights — blueprint lines are hairline — */
+  --border-hair:  1px;
+  --border-thin:  1.5px;
+  --border-thick: 2px;
+}
