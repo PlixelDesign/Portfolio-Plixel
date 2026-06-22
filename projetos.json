@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Identidade Visual UCADIS",
+    "cliente": "UCADIS - Ministério Infantil",
+    "categoria": "identidade visual",
+    "imagem": "assets/Projetos/capa-desktop.png",
+    "diagnostico": "A UCADIS tinha propósito, mas não tinha marca. Comunicação visual inconsistente, sem linguagem própria, sem padronização entre materiais físicos e digitais. Funcionava como departamento, não como marca, e isso custava reconhecimento, pertencimento e força de comunicação.",
+    "processo": "Reposicionamento visual completo, não uma logo isolada: redesenho da marca central com versões secundária, monocromática e símbolo isolado; sistema cromático próprio (Azul Vital, Turquesa, Amarelo Luz, Coral); universo gráfico com padrões exclusivos e sistema modular; quatro mascotes proprietários (Tuco, Bruno, Carol, Mel) com função simbólica na narrativa da marca; aplicações reais em crachá, uniforme, garrafinha, flyer institucional e material infantil.",
+    "resultado": "Transformamos um departamento infantil em um universo de marca capaz de gerar pertencimento, reconhecimento e conexão emocional. Antes fragmentado, depois sistema integrado: os materiais conversam entre si, os personagens criaram vínculo com as crianças, e a marca ganhou escalabilidade para eventos, campanhas e material didático."
+  },
+  {
+    "titulo": "[PLACEHOLDER] Social media cliente 2",
+    "cliente": "Cliente real a inserir",
+    "categoria": "social media",
+    "imagem": "assets/placeholders/social-media-cliente-2.svg",
+    "diagnostico": "Inserir aqui o problema de comunicação, oferta ou consistência do perfil.",
+    "processo": "Inserir aqui a direção editorial, os formatos e a lógica visual aplicada.",
+    "resultado": "Inserir aqui o ganho prático: clareza, recorrência, vendas, agenda ou posicionamento."
+  },
+  {
+    "titulo": "[PLACEHOLDER] Vídeo cliente 3",
+    "cliente": "Cliente real a inserir",
+    "categoria": "vídeo",
+    "imagem": "assets/placeholders/video-cliente-3.svg",
+    "diagnostico": "Inserir aqui o objetivo do vídeo e o bloqueio que ele precisava destravar.",
+    "processo": "Inserir aqui roteiro, edição, ritmo, decisão visual e chamada principal.",
+    "resultado": "Inserir aqui o resultado publicado, entregue ou validado pelo cliente."
+  },
+  {
+    "titulo": "[PLACEHOLDER] Material de campanha cliente 4",
+    "cliente": "Cliente real a inserir",
+    "categoria": "campanha",
+    "imagem": "assets/placeholders/campanha-cliente-4.svg",
+    "diagnostico": "Inserir aqui o problema de campanha, lançamento, evento ou venda pontual.",
+    "processo": "Inserir aqui a estrutura das peças, hierarquia de informação e sistema visual.",
+    "resultado": "Inserir aqui o resultado da campanha, aprovação, alcance ou conversão."
+  }
+]
