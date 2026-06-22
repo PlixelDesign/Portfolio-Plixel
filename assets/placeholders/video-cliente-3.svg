@@ -1,0 +1,18 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder de vídeo cliente 3</title>
+  <desc id="desc">Arquivo visual temporário para substituir por frame real de vídeo.</desc>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#0D2342"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <rect x="120" y="190" width="960" height="540" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <polygon points="555,385 555,535 690,460" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linejoin="round"/>
+  <text x="120" y="150" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="18" letter-spacing="5">PLACEHOLDER / VÍDEO</text>
+  <text x="600" y="610" text-anchor="middle" fill="#FFFFFF" font-family="Bebas Neue, Arial Narrow, sans-serif" font-size="82" letter-spacing="14">CLIENTE 03</text>
+  <text x="600" y="676" text-anchor="middle" fill="#60A5FA" font-family="Poppins, Arial, sans-serif" font-size="22" letter-spacing="4">TROCAR POR FRAME REAL</text>
+  <text x="120" y="792" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">@plixel_design</text>
+  <text x="1080" y="792" text-anchor="end" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">03 / 04</text>
+</svg>
