@@ -1,0 +1,43 @@
+/* ============================================================
+   PLIXEL — EFFECTS: grid background, shadows, borders
+   The blueprint grid + technical lines define the surface.
+   Shadows are subtle; the brand is flat & technical, not glossy.
+   ============================================================ */
+:root {
+  /* — Shadows (used sparingly, e.g. floating mockups on dark) — */
+  --shadow-mockup:  0 40px 80px -20px rgba(0,0,0,0.55);
+  --shadow-card:    0 8px 24px -8px rgba(0,0,0,0.35);
+  --shadow-soft:    0 2px 8px rgba(0,0,0,0.18);
+
+  /* — Glow for neon technical lines / active states — */
+  --glow-blue:      0 0 16px rgba(96,165,250,0.45);
+  --glow-yellow:    0 0 18px rgba(255,215,0,0.40);
+
+  /* — The blueprint grid as a reusable background-image value — */
+  --bg-grid:
+    linear-gradient(rgba(96,165,250,0.07) var(--border-hair), transparent var(--border-hair)),
+    linear-gradient(90deg, rgba(96,165,250,0.07) var(--border-hair), transparent var(--border-hair));
+}
+
+/* Apply the technical grid to any dark surface. */
+.plx-grid {
+  background-color: var(--plx-navy-deep);
+  background-image: var(--bg-grid);
+  background-size: var(--grid-cell) var(--grid-cell);
+}
+.plx-grid--graphite {
+  background-color: var(--plx-graphite);
+  background-image: var(--bg-grid);
+  background-size: var(--grid-cell) var(--grid-cell);
+}
+
+/* A subtle paper grain often layered on dark backgrounds. */
+.plx-grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/></svg>");
+}
