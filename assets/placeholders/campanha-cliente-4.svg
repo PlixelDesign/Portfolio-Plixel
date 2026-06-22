@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder de campanha cliente 4</title>
+  <desc id="desc">Arquivo visual temporário para substituir por peça real de campanha.</desc>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#0D2342"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <rect x="102" y="102" width="996" height="696" fill="none" stroke="#60A5FA" stroke-width="2"/>
+  <line x1="102" y1="300" x2="1098" y2="300" stroke="#60A5FA" stroke-opacity="0.72"/>
+  <line x1="420" y1="102" x2="420" y2="798" stroke="#60A5FA" stroke-opacity="0.72"/>
+  <text x="102" y="72" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="18" letter-spacing="5">PLACEHOLDER / CAMPANHA</text>
+  <text x="696" y="440" text-anchor="middle" fill="#FFFFFF" font-family="Bebas Neue, Arial Narrow, sans-serif" font-size="82" letter-spacing="14">CLIENTE 04</text>
+  <text x="696" y="508" text-anchor="middle" fill="#60A5FA" font-family="Poppins, Arial, sans-serif" font-size="22" letter-spacing="4">SUBSTITUIR PELA PEÇA FINAL</text>
+  <text x="102" y="842" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">@plixel_design</text>
+  <text x="1098" y="842" text-anchor="end" fill="#FFFFFF" fill-opacity="0.36" font-family="Poppins, Arial, sans-serif" font-size="16" letter-spacing="4">04 / 04</text>
+</svg>
