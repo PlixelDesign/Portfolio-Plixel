@@ -1,0 +1,59 @@
+/* ============================================================
+   PLIXEL — COLOR TOKENS
+   "Design é ferramenta de conversão, não decoração."
+   Rule: max 3 colors per slide. Action colors (yellow/orange)
+   never as a background, max ~10% of a composition.
+   ============================================================ */
+:root {
+  /* — PRIMARY: navy blueprint family (dominates every artwork) — */
+  --plx-navy-deep:    #0D2342;  /* Azul Profundo — main dark background */
+  --plx-navy-mid:     #1B3659;  /* Azul Médio — background variation */
+  --plx-blue:         #2563EB;  /* Azul Vibrante — primary highlight */
+  --plx-blue-neon:    #60A5FA;  /* Azul Néon — technical lines, labels, grid */
+  --plx-graphite:     #1A1B1C;  /* Preto Gráfico — alternate dark background */
+  --plx-white:        #FFFFFF;  /* Branco Puro — text on dark */
+  --plx-white-off:    #F5FAFF;  /* Branco Off — light-slide background */
+
+  /* — ACTION: max 10% of composition, NEVER a background — */
+  --plx-yellow:       #FFD700;  /* Amarelo Néon — CTA, key word, urgency */
+  --plx-orange:       #FF6B35;  /* Laranja — punctual dramatic accent */
+
+  /* — FUNCTIONAL: only inside diagnostic context — */
+  --plx-red:          #FF3333;  /* error / problem markers */
+  --plx-red-hand:     #D92B2B;  /* hand-drawn editorial circles */
+  --plx-green:        #4CAF50;  /* validations / correct markers */
+
+  /* — Neutral ink steps (derived from navy for UI surfaces) — */
+  --plx-ink-900: #0D2342;
+  --plx-ink-700: #1B3659;
+  --plx-ink-500: #34506F;
+  --plx-ink-300: #6E89A8;
+  --plx-ink-100: #C7D6E6;
+
+  /* ============================================================
+     SEMANTIC ALIASES — reference these in components
+     ============================================================ */
+  --surface-base:      var(--plx-navy-deep);
+  --surface-alt:       var(--plx-graphite);
+  --surface-raised:    var(--plx-navy-mid);
+  --surface-light:     var(--plx-white-off);
+
+  --text-on-dark:      var(--plx-white);
+  --text-on-light:     var(--plx-navy-deep);
+  --text-muted:        rgba(255,255,255,0.55);
+  --text-signature:    rgba(255,255,255,0.35); /* 4-corner technical signature */
+  --text-accent:       var(--plx-blue-neon);
+
+  --accent-primary:    var(--plx-blue);
+  --accent-technical:  var(--plx-blue-neon);
+  --accent-cta:        var(--plx-yellow);
+  --accent-drama:      var(--plx-orange);
+
+  --line-technical:    var(--plx-blue-neon);   /* 1px blueprint cota lines */
+  --mark-error:        var(--plx-red);
+  --mark-correct:      var(--plx-green);
+  --mark-editorial:    var(--plx-red-hand);
+
+  /* grid line color (used at low alpha — see effects.css) */
+  --grid-line:         var(--plx-blue-neon);
+}
